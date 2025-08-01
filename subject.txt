@@ -1,0 +1,3 @@
+  Your invoice #$invoice  is pending $english_name
+Payment reminder from $company - Due $date $english_name
+

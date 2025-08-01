@@ -1,0 +1,5 @@
+email=xotom33730@dariolo.com
+password=Amina@2212sss
+invoice_url=https://paypal354325.plutio.com/financials/invoices/ytmkmRfnWXdb7xitj/edit
+headless=False
+delay=2
